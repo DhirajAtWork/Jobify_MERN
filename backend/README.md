@@ -3901,7 +3901,7 @@ pages/AddJob.jsx
 import { FormRow } from "../components";
 import Wrapper from "../assets/wrappers/DashboardFormPage";
 import { useOutletContext } from "react-router-dom";
-import { JOB_STATUS, JOB_TYPE } from "../../../utils/constants";
+import { JOB_STATUS, JOB_TYPE } from "../utils/constants";
 import { Form, useNavigation, redirect } from "react-router-dom";
 import { toast } from "react-toastify";
 import customFetch from "../utils/customFetch";
@@ -4458,7 +4458,7 @@ pages/EditJob.jsx
 import { FormRow, FormRowSelect } from "../components";
 import Wrapper from "../assets/wrappers/DashboardFormPage";
 import { useLoaderData } from "react-router-dom";
-import { JOB_STATUS, JOB_TYPE } from "../../../utils/constants";
+import { JOB_STATUS, JOB_TYPE } from "../utils/constants";
 import { Form, useNavigation, redirect } from "react-router-dom";
 import { toast } from "react-toastify";
 import customFetch from "../utils/customFetch";
@@ -5626,7 +5626,7 @@ export const getAllJobs = async (req, res) => {
 import { FormRow, FormRowSelect, SubmitBtn } from ".";
 import Wrapper from "../assets/wrappers/DashboardFormPage";
 import { Form, useSubmit, Link } from "react-router-dom";
-import { JOB_TYPE, JOB_STATUS, JOB_SORT_BY } from "../../../utils/constants";
+import { JOB_TYPE, JOB_STATUS, JOB_SORT_BY } from "../utils/constants";
 import { useAllJobsContext } from "../pages/AllJobs";
 
 const SearchContainer = () => {
@@ -5746,7 +5746,7 @@ SearchContainer.js
 import { FormRow, FormRowSelect } from ".";
 import Wrapper from "../assets/wrappers/DashboardFormPage";
 import { Form, useSubmit, Link } from "react-router-dom";
-import { JOB_TYPE, JOB_STATUS, JOB_SORT_BY } from "../../../utils/constants";
+import { JOB_TYPE, JOB_STATUS, JOB_SORT_BY } from "../utils/constants";
 import { useAllJobsContext } from "../pages/AllJobs";
 const SearchContainer = () => {
   const { searchValues } = useAllJobsContext();
@@ -6704,7 +6704,7 @@ export const action =
 import { FormRow, FormRowSelect, SubmitBtn } from "../components";
 import Wrapper from "../assets/wrappers/DashboardFormPage";
 import { useLoaderData, useParams } from "react-router-dom";
-import { JOB_STATUS, JOB_TYPE } from "../../../utils/constants";
+import { JOB_STATUS, JOB_TYPE } from "../utils/constants";
 import { Form, redirect } from "react-router-dom";
 import { toast } from "react-toastify";
 import customFetch from "../utils/customFetch";
