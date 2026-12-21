@@ -38,8 +38,9 @@ cloudinary.config({
 if (process.env.NODE_ENV === "development") {
   app.use(morgan("dev"));
 }
-
-app.use(express.static(path.resolve("../client/dist")));
+app.get('/', (req, res) => {
+  res.json({ msg: 'Jobify API is running' });
+});
 app.use(express.json());
 
 app.use(cookieParser());
