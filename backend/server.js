@@ -43,20 +43,14 @@ app.use(express.json());
 
 app.use(cookieParser());
 
-app.get("/api/v1/test", (req, res) => {
-  res.json({ msg: "test route" });
-});
-
 
 app.use('/api/v1/jobs',authenticateUser,jobRouter);
 app.use('/api/v1/users',authenticateUser,userRouter);
 app.use("/api/v1/auth",authRouter);
 
-app.get("*", (req, res) => {
-  res.sendFile(path.resolve(__dirname, "./client/dist", "index.html"));
+app.get("/", (req, res) => {
+  res.json({ msg: "Jobify API is running" });
 });
-
-
 
 // 404 error not found handler
 
