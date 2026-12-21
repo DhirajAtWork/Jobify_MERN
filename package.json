@@ -1,0 +1,16 @@
+{
+  "name": "jobifyagain",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "setup-project": "cd backend && npm i && cd ../client && npm i",
+    "setup-production-app": "cd backend && npm i && cd ../client && npm i && npm run build",
+    "server": "cd backend && nodemon server",
+    "dev": "concurrently --kill-others-on-fail \" npm run server\" \" npm run client\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
